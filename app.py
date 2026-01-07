@@ -15,7 +15,7 @@
 #     st.success("PDF uploaded successfully!")
 #     st.write("📃 Extracted text (preview):")
 #     st.write(text[:1000])  # show first 1000 characters
-
+#
 
 # import streamlit as st
 # from pypdf import PdfReader
